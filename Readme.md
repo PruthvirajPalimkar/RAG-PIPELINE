@@ -16,3 +16,18 @@ npm install @qdrant/js-client-rest
 12. Upsert points to the collection 
 13. npm install dotenv and add import "dotenv/config" into indexing.ts
 14. Run the code and you should see the collection getting updated 
+
+<!-- BASIC RAG Project -->
+
+1. Create our knowledge base (Some .txt files)
+2. Document Loading
+3. Chunking
+4. Create Embeddings
+5. Store the embedding into our Vector DB
+6. Create query
+7. Create Embeddings
+8. Retrive relevant chunks from vector DB
+9. Pass the chunks and query into LLM
+10. Generate the final response for our query 
+
+personal notes: i have used ollama as open ai needed paid credits 
