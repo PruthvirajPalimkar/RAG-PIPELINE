@@ -2,10 +2,11 @@ import { loadDocument } from './loadDocument.js';
 import { chunkDocument } from './chunkDocument.js';
 import { createEmbedding } from './createEmbedding.js';
 import { storeEmbeddings } from './storeEmbeddings.js';
+import { DOCUMENT_PATHS } from "./config.js";
 
-await indexDocuments("./src/docs/sam.txt");
-await indexDocuments("./src/docs/elon.txt");
-await indexDocuments("./src/docs/dario.txt");
+for(const filePath of DOCUMENT_PATHS){
+    await indexDocument(filePath);
+}
 
 async function indexDocuments(filePath){
     const data = await loadDocument(filePath);
@@ -16,5 +17,7 @@ async function indexDocuments(filePath){
     
     const storeEmbedding = storeEmbeddings(filePath, chunks, embeddings)
 }
+
+
 
 

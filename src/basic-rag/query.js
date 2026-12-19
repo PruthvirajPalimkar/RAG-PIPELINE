@@ -7,7 +7,11 @@ const query = "hi how are you doing";
 
 const [embedding] = await createEmbedding([query]);
 
-const relevantChunks = await retrieveChunks(embedding);
+const relevantChunks = await retrieveChunks(embedding); // Dense Retrieval (Vector Similarity Search)
+
+// Keyword Search - retrieveBM25.js
+
+// RRF
 
 // console.log("Relevant Chunks: ", relevantChunks);
 
