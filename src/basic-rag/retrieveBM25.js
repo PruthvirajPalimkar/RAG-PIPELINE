@@ -63,10 +63,10 @@ export async function retrieveBM25(query) {
         return { payload, score};
     })
 
-    console.log(scoredChunks
-        .filter(({ score }) =>  score > 0)
-        .sort((a, b) => b.score - a.score)
-        .slice(0,5));
+    // console.log(scoredChunks
+    //     .filter(({ score }) =>  score > 0)
+    //     .sort((a, b) => b.score - a.score)
+    //     .slice(0,5));
     return scoredChunks
         .filter(({ score }) =>  score > 0)
         .sort((a, b) => b.score - a.score)

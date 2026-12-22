@@ -39,4 +39,4 @@ const result = await client.query("quotes", {
     with_payload: true,
 });
 
-console.log(result.points);
+// console.log(result.points);
